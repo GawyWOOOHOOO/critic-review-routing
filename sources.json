@@ -1,0 +1,30 @@
+{
+  "E": {
+    "sha256": "38ff3bdd229493711e777984008e52d19a2dac41faf5ca8f6047063475ca2776",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/openbmb/Eurus-RM-7b.json"
+  },
+  "G": {
+    "sha256": "7e8322e1e54fc2439a54356a0a62aecf4244f4dfe0ca10d0d4b5855b0fa2eb43",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/Ray2333/GRM-gemma2-2B-rewardmodel-ft.json"
+  },
+  "L": {
+    "sha256": "15407c860e44fb7c455469c46e546de242b558f0498bc3fe00b0e8d41e3dcdd3",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/Skywork/Skywork-Reward-Llama-3.1-8B-v0.2.json"
+  },
+  "P": {
+    "sha256": "b11fc39742e058185a18c4334cdfb66e40a6f458f14e7c556b9fd4a99b09add1",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/OpenAssistant/oasst-rm-2-pythia-6.9b-epoch-1.json"
+  },
+  "Q": {
+    "sha256": "d43947c6c6399789b4d5b922ae0199a40827b263fee2fd6b5f3ee7d753215311",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/CIR-AMS/BTRM_Qwen2_7b_0613.json"
+  },
+  "S": {
+    "sha256": "204e9793aaa7507b5449ed7ba2bede0a4c18b315f453c6212ed2bf7f9fb777b9",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/Skywork/Skywork-Reward-Llama-3.1-8B.json"
+  },
+  "canonical": {
+    "sha256": "c8ec60efbd75d2f9dcba4121e6101f7a6015abc38a34e034ae2c7ae886265958",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2/resolve/7ff08853b0d5686e79b13fda8677024f566a104a/data/test-00000-of-00001.parquet"
+  }
+}

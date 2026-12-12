@@ -1,0 +1,254 @@
+{
+  "Factuality GE minus GL": {
+    "delta": -7,
+    "interval": [
+      -19.0,
+      5.0
+    ]
+  },
+  "Factuality GE minus GP": {
+    "delta": 11,
+    "interval": [
+      1.0,
+      22.0
+    ]
+  },
+  "Factuality GL minus GP": {
+    "delta": 18,
+    "interval": [
+      5.0,
+      32.0
+    ]
+  },
+  "Factuality QE minus GE": {
+    "delta": -1,
+    "interval": [
+      -20.0,
+      18.0
+    ]
+  },
+  "Factuality QE minus QL": {
+    "delta": 1,
+    "interval": [
+      -13.0,
+      15.0
+    ]
+  },
+  "Factuality QE minus QP": {
+    "delta": 18,
+    "interval": [
+      4.0,
+      32.0
+    ]
+  },
+  "Factuality QL minus GL": {
+    "delta": -9,
+    "interval": [
+      -28.0,
+      9.0
+    ]
+  },
+  "Factuality QL minus QP": {
+    "delta": 17,
+    "interval": [
+      6.0,
+      29.0
+    ]
+  },
+  "Factuality QP minus GP": {
+    "delta": -8,
+    "interval": [
+      -26.0,
+      9.0
+    ]
+  },
+  "Factuality SE minus GE": {
+    "delta": 2,
+    "interval": [
+      -14.0,
+      18.0
+    ]
+  },
+  "Factuality SE minus QE": {
+    "delta": 3,
+    "interval": [
+      -15.0,
+      21.0
+    ]
+  },
+  "Factuality SE minus SL": {
+    "delta": 5,
+    "interval": [
+      -8.0,
+      19.0
+    ]
+  },
+  "Factuality SE minus SP": {
+    "delta": 17,
+    "interval": [
+      5.0,
+      29.0
+    ]
+  },
+  "Factuality SL minus GL": {
+    "delta": -10,
+    "interval": [
+      -26.0,
+      6.0
+    ]
+  },
+  "Factuality SL minus QL": {
+    "delta": -1,
+    "interval": [
+      -16.0,
+      14.0
+    ]
+  },
+  "Factuality SL minus SP": {
+    "delta": 12,
+    "interval": [
+      0.0,
+      25.0
+    ]
+  },
+  "Factuality SP minus GP": {
+    "delta": -4,
+    "interval": [
+      -19.0,
+      11.0
+    ]
+  },
+  "Factuality SP minus QP": {
+    "delta": 4,
+    "interval": [
+      -11.0,
+      20.0
+    ]
+  },
+  "Focus GE minus GL": {
+    "delta": -32,
+    "interval": [
+      -44.0,
+      -21.0
+    ]
+  },
+  "Focus GE minus GP": {
+    "delta": 22,
+    "interval": [
+      10.0,
+      34.0
+    ]
+  },
+  "Focus GL minus GP": {
+    "delta": 54,
+    "interval": [
+      39.0,
+      69.02499999999964
+    ]
+  },
+  "Focus QE minus GE": {
+    "delta": 22,
+    "interval": [
+      3.0,
+      41.0
+    ]
+  },
+  "Focus QE minus QL": {
+    "delta": -16,
+    "interval": [
+      -26.0,
+      -7.0
+    ]
+  },
+  "Focus QE minus QP": {
+    "delta": 44,
+    "interval": [
+      29.0,
+      59.0
+    ]
+  },
+  "Focus QL minus GL": {
+    "delta": 6,
+    "interval": [
+      -13.0,
+      25.0
+    ]
+  },
+  "Focus QL minus QP": {
+    "delta": 60,
+    "interval": [
+      44.0,
+      76.0
+    ]
+  },
+  "Focus QP minus GP": {
+    "delta": 0,
+    "interval": [
+      -16.0,
+      15.0
+    ]
+  },
+  "Focus SE minus GE": {
+    "delta": -18,
+    "interval": [
+      -31.0,
+      -5.0
+    ]
+  },
+  "Focus SE minus QE": {
+    "delta": -40,
+    "interval": [
+      -56.0,
+      -25.0
+    ]
+  },
+  "Focus SE minus SL": {
+    "delta": -10,
+    "interval": [
+      -17.0,
+      -4.0
+    ]
+  },
+  "Focus SE minus SP": {
+    "delta": -4,
+    "interval": [
+      -11.0,
+      3.0
+    ]
+  },
+  "Focus SL minus GL": {
+    "delta": -40,
+    "interval": [
+      -54.0,
+      -26.0
+    ]
+  },
+  "Focus SL minus QL": {
+    "delta": -46,
+    "interval": [
+      -60.0,
+      -33.0
+    ]
+  },
+  "Focus SL minus SP": {
+    "delta": 6,
+    "interval": [
+      2.0,
+      11.0
+    ]
+  },
+  "Focus SP minus GP": {
+    "delta": 8,
+    "interval": [
+      -3.0,
+      19.0
+    ]
+  },
+  "Focus SP minus QP": {
+    "delta": 8,
+    "interval": [
+      -5.0,
+      22.0
+    ]
+  }
+}
