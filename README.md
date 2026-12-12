@@ -22,6 +22,10 @@ At 10% and 30% review, Eurus continued to lose detections on Skywork/Focus (−9
 
 **Reproduce.** Run `python3 verify.py` offline with Python 3.11 and NumPy 2.4.4. To regenerate the numeric evidence use `python3 acquire.py` (PyArrow 26.0.1 and curl), then `python3 analyze.py` and `python3 verify.py`. Score snapshots, a separate key, source hashes, primary and sensitivity outputs, all paired contrasts, and the prespecified protocol are included.
 
+## Transfer to unseen tasks
+
+A [second study](studies/transfer/README.md) tested whether critic dissent identified missed errors on new tasks. On instruction following it caught 9 of 10 errors versus 7 at the same 20 review slots. On Python it caught 7 of 7 versus 6 at 32 slots, a difference consistent with shuffling dissent within confidence bands. Only the first task met the prespecified evidence criterion. The paired math records failed an answer-text alignment check and were excluded.
+
 ## Contributions
 
 Sibo Tao asked whether the initial Factuality and Focus result held across additional model pairs and requested a test of why it changed. AI assistance was used to specify the comparisons, implement and run the analysis, verify the queue counts, and draft the report.

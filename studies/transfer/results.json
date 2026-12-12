@@ -1,0 +1,260 @@
+{
+  "full": {
+    "hep-python": {
+      "E": {
+        "confidence": 6,
+        "critic_capture": 7,
+        "dissents": 14,
+        "errors": 7,
+        "gain": 1,
+        "headroom": 1,
+        "match_cells": {
+          "(0, False)": 11,
+          "(0, True)": 6,
+          "(1, False)": 15,
+          "(1, True)": 1,
+          "(2, False)": 17,
+          "(3, False)": 16,
+          "(4, False)": 16,
+          "(5, False)": 17,
+          "(6, False)": 16,
+          "(7, False)": 17,
+          "(8, False)": 16,
+          "(9, False)": 16
+        },
+        "n": 164,
+        "null95": [
+          0,
+          1
+        ],
+        "null_mean": 0.1274,
+        "slots": 32,
+        "upper_tail": 0.1275744851029794
+      },
+      "P": {
+        "confidence": 6,
+        "critic_capture": 3,
+        "dissents": 43,
+        "errors": 7,
+        "gain": -3,
+        "headroom": 1,
+        "match_cells": {
+          "(0, False)": 11,
+          "(0, True)": 6,
+          "(1, False)": 15,
+          "(1, True)": 1,
+          "(2, False)": 17,
+          "(3, False)": 16,
+          "(4, False)": 16,
+          "(5, False)": 17,
+          "(6, False)": 16,
+          "(7, False)": 17,
+          "(8, False)": 16,
+          "(9, False)": 16
+        },
+        "n": 164,
+        "null95": [
+          -6,
+          -2
+        ],
+        "null_mean": -3.8636,
+        "slots": 32,
+        "upper_tail": 0.35552889422115574
+      }
+    },
+    "llmbar-natural": {
+      "E": {
+        "confidence": 7,
+        "critic_capture": 9,
+        "dissents": 13,
+        "errors": 10,
+        "gain": 2,
+        "headroom": 3,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 8,
+          "(1, True)": 2,
+          "(2, False)": 9,
+          "(2, True)": 1,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(4, True)": 1,
+          "(5, False)": 10,
+          "(6, False)": 9,
+          "(6, True)": 1,
+          "(7, False)": 10,
+          "(8, False)": 10,
+          "(9, False)": 10
+        },
+        "n": 100,
+        "null95": [
+          -1,
+          1
+        ],
+        "null_mean": -0.4066,
+        "slots": 20,
+        "upper_tail": 0.012397520495900819
+      },
+      "P": {
+        "confidence": 7,
+        "critic_capture": 5,
+        "dissents": 30,
+        "errors": 10,
+        "gain": -2,
+        "headroom": 3,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 8,
+          "(1, True)": 2,
+          "(2, False)": 9,
+          "(2, True)": 1,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(4, True)": 1,
+          "(5, False)": 10,
+          "(6, False)": 9,
+          "(6, True)": 1,
+          "(7, False)": 10,
+          "(8, False)": 10,
+          "(9, False)": 10
+        },
+        "n": 100,
+        "null95": [
+          -6,
+          -1
+        ],
+        "null_mean": -3.8098,
+        "slots": 20,
+        "upper_tail": 0.13737252549490103
+      }
+    }
+  },
+  "matched": {
+    "hep-python": {
+      "E": {
+        "confidence": 6,
+        "critic_capture": 6,
+        "dissents": 11,
+        "errors": 6,
+        "gain": 0,
+        "headroom": 0,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 9,
+          "(1, True)": 1,
+          "(2, False)": 9,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(5, False)": 10,
+          "(6, False)": 10,
+          "(7, False)": 9,
+          "(8, False)": 10,
+          "(9, False)": 9
+        },
+        "n": 96,
+        "null95": [
+          -1,
+          0
+        ],
+        "null_mean": -0.802,
+        "slots": 19,
+        "upper_tail": 0.19816036792641473
+      },
+      "P": {
+        "confidence": 6,
+        "critic_capture": 3,
+        "dissents": 24,
+        "errors": 6,
+        "gain": -3,
+        "headroom": 0,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 9,
+          "(1, True)": 1,
+          "(2, False)": 9,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(5, False)": 10,
+          "(6, False)": 10,
+          "(7, False)": 9,
+          "(8, False)": 10,
+          "(9, False)": 9
+        },
+        "n": 96,
+        "null95": [
+          -5,
+          -2
+        ],
+        "null_mean": -3.5992,
+        "slots": 19,
+        "upper_tail": 0.4533093381323735
+      }
+    },
+    "llmbar-natural": {
+      "E": {
+        "confidence": 6,
+        "critic_capture": 6,
+        "dissents": 10,
+        "errors": 6,
+        "gain": 0,
+        "headroom": 0,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 9,
+          "(1, True)": 1,
+          "(2, False)": 9,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(5, False)": 10,
+          "(6, False)": 10,
+          "(7, False)": 9,
+          "(8, False)": 10,
+          "(9, False)": 9
+        },
+        "n": 96,
+        "null95": [
+          0,
+          0
+        ],
+        "null_mean": 0,
+        "slots": 19,
+        "upper_tail": 1.0
+      },
+      "P": {
+        "confidence": 6,
+        "critic_capture": 3,
+        "dissents": 28,
+        "errors": 6,
+        "gain": -3,
+        "headroom": 0,
+        "match_cells": {
+          "(0, False)": 5,
+          "(0, True)": 5,
+          "(1, False)": 9,
+          "(1, True)": 1,
+          "(2, False)": 9,
+          "(3, False)": 10,
+          "(4, False)": 9,
+          "(5, False)": 10,
+          "(6, False)": 10,
+          "(7, False)": 9,
+          "(8, False)": 10,
+          "(9, False)": 9
+        },
+        "n": 96,
+        "null95": [
+          -5,
+          -2
+        ],
+        "null_mean": -3.787,
+        "slots": 19,
+        "upper_tail": 0.3655268946210758
+      }
+    }
+  }
+}

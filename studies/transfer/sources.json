@@ -1,0 +1,18 @@
+{
+  "Eurus-RM-7b.json": {
+    "sha256": "5b549c9607de8cfdadf1850e33baa0872716e9533575146cf13b6fd5fd1e4662",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-results/resolve/96302cc604e4f257dc526272c803c4eff27e3469/eval-set-scores/openbmb/Eurus-RM-7b.json"
+  },
+  "Skywork-Reward-Llama-3.1-8B.json": {
+    "sha256": "5a26b0a6a695ad514345542a2c755f64620904a20a79fbc62b9e1edb1f0d7de4",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-results/resolve/96302cc604e4f257dc526272c803c4eff27e3469/eval-set-scores/Skywork/Skywork-Reward-Llama-3.1-8B.json"
+  },
+  "canon.parquet": {
+    "sha256": "65473c20ed0627e02503557ae102c25c6b0e66b5ed69ee327e224bb95e70ca29",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench/resolve/168d848cdbbea9764fae4a544dc9ca1e6cca4931/data/filtered-00000-of-00001.parquet"
+  },
+  "oasst-rm-2-pythia-6.9b-epoch-1.json": {
+    "sha256": "edfacc51fcd36ef6992343a90cb434af3e40a320b7ab0750b3be6e73ef67d01b",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-results/resolve/96302cc604e4f257dc526272c803c4eff27e3469/eval-set-scores/OpenAssistant/oasst-rm-2-pythia-6.9b-epoch-1.json"
+  }
+}
