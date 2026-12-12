@@ -24,7 +24,7 @@ At 10% and 30% review, Eurus continued to lose detections on Skywork/Focus (−9
 
 ## Transfer to unseen tasks
 
-A [second study](studies/transfer/README.md) tested whether critic dissent identified missed errors on new tasks. On instruction following it caught 9 of 10 errors versus 7 at the same 20 review slots. On Python it caught 7 of 7 versus 6 at 32 slots, a difference consistent with shuffling dissent within confidence bands. Only the first task met the prespecified evidence criterion. The paired math records failed an answer-text alignment check and were excluded.
+A [second study](studies/transfer/README.md) tested whether critic dissent identified missed errors on new tasks. On instruction following it caught 9 of 10 errors versus 7 at the same 20 review slots. On Python it caught 7 of 7 versus 6 at 32 slots, a difference consistent with shuffling dissent within confidence bands. Only the first task met the prespecified evidence criterion. On four additional held-back instruction subsets, confidence found 23 of 42 errors in 62 slots. Eurus disagreement found eight. Confidence left room for improvement on every subset, yet prioritizing dissent hurt on all four. The paired math records failed an answer-text alignment check and were excluded.
 
 ## Contributions
 

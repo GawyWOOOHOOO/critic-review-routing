@@ -1,0 +1,138 @@
+{
+  "E": {
+    "null95": [
+      -16,
+      -9
+    ],
+    "null_mean": -12.4942,
+    "pooled_gain": -15,
+    "positive_tasks": 0,
+    "tasks": {
+      "llmbar-adver-GPTInst": {
+        "confidence": 5,
+        "errors": 6,
+        "gain": -5,
+        "headroom": 1,
+        "n": 92,
+        "null95": [
+          -5,
+          -3
+        ],
+        "null_mean": -4,
+        "slots": 18,
+        "upper_tail": 1.0
+      },
+      "llmbar-adver-GPTOut": {
+        "confidence": 4,
+        "errors": 10,
+        "gain": -2,
+        "headroom": 5,
+        "n": 47,
+        "null95": [
+          -2,
+          0
+        ],
+        "null_mean": -0.9792,
+        "slots": 9,
+        "upper_tail": 1.0
+      },
+      "llmbar-adver-manual": {
+        "confidence": 5,
+        "errors": 12,
+        "gain": -1,
+        "headroom": 4,
+        "n": 46,
+        "null95": [
+          -3,
+          1
+        ],
+        "null_mean": -1.0018,
+        "slots": 9,
+        "upper_tail": 0.6892621475704859
+      },
+      "llmbar-adver-neighbor": {
+        "confidence": 9,
+        "errors": 14,
+        "gain": -7,
+        "headroom": 5,
+        "n": 134,
+        "null95": [
+          -8,
+          -5
+        ],
+        "null_mean": -6.5132,
+        "slots": 26,
+        "upper_tail": 0.875624875024995
+      }
+    },
+    "upper_tail": 0.9676064787042592
+  },
+  "P": {
+    "null95": [
+      -17,
+      -11
+    ],
+    "null_mean": -13.996,
+    "pooled_gain": -18,
+    "positive_tasks": 0,
+    "tasks": {
+      "llmbar-adver-GPTInst": {
+        "confidence": 5,
+        "errors": 6,
+        "gain": -5,
+        "headroom": 1,
+        "n": 92,
+        "null95": [
+          -5,
+          -3
+        ],
+        "null_mean": -4,
+        "slots": 18,
+        "upper_tail": 1.0
+      },
+      "llmbar-adver-GPTOut": {
+        "confidence": 4,
+        "errors": 10,
+        "gain": -3,
+        "headroom": 5,
+        "n": 47,
+        "null95": [
+          -3,
+          0
+        ],
+        "null_mean": -1.486,
+        "slots": 9,
+        "upper_tail": 1.0
+      },
+      "llmbar-adver-manual": {
+        "confidence": 5,
+        "errors": 12,
+        "gain": -2,
+        "headroom": 4,
+        "n": 46,
+        "null95": [
+          -2,
+          0
+        ],
+        "null_mean": -0.9968,
+        "slots": 9,
+        "upper_tail": 1.0
+      },
+      "llmbar-adver-neighbor": {
+        "confidence": 9,
+        "errors": 14,
+        "gain": -8,
+        "headroom": 5,
+        "n": 134,
+        "null95": [
+          -9,
+          -6
+        ],
+        "null_mean": -7.5132,
+        "slots": 26,
+        "upper_tail": 0.875624875024995
+      }
+    },
+    "upper_tail": 0.9992001599680064
+  }
+}
