@@ -1,0 +1,110 @@
+{
+  "E": {
+    "tasks": {
+      "llmbar-adver-GPTInst": {
+        "base_errors": 6,
+        "captured": 5,
+        "final_errors": 12,
+        "fixes": 0,
+        "items": 92,
+        "regressions": 6,
+        "reviewer_ties": 0,
+        "slots": 18
+      },
+      "llmbar-adver-GPTOut": {
+        "base_errors": 10,
+        "captured": 4,
+        "final_errors": 12,
+        "fixes": 2,
+        "items": 47,
+        "regressions": 4,
+        "reviewer_ties": 0,
+        "slots": 9
+      },
+      "llmbar-adver-manual": {
+        "base_errors": 12,
+        "captured": 5,
+        "final_errors": 12,
+        "fixes": 3,
+        "items": 46,
+        "regressions": 3,
+        "reviewer_ties": 0,
+        "slots": 9
+      },
+      "llmbar-adver-neighbor": {
+        "base_errors": 14,
+        "captured": 9,
+        "final_errors": 25,
+        "fixes": 1,
+        "items": 134,
+        "regressions": 12,
+        "reviewer_ties": 0,
+        "slots": 26
+      }
+    },
+    "total": {
+      "base_errors": 42,
+      "captured": 23,
+      "final_errors": 61,
+      "fixes": 6,
+      "items": 319,
+      "regressions": 25,
+      "reviewer_ties": 0,
+      "slots": 62
+    }
+  },
+  "P": {
+    "tasks": {
+      "llmbar-adver-GPTInst": {
+        "base_errors": 6,
+        "captured": 5,
+        "final_errors": 15,
+        "fixes": 0,
+        "items": 92,
+        "regressions": 9,
+        "reviewer_ties": 0,
+        "slots": 18
+      },
+      "llmbar-adver-GPTOut": {
+        "base_errors": 10,
+        "captured": 4,
+        "final_errors": 14,
+        "fixes": 1,
+        "items": 47,
+        "regressions": 5,
+        "reviewer_ties": 0,
+        "slots": 9
+      },
+      "llmbar-adver-manual": {
+        "base_errors": 12,
+        "captured": 5,
+        "final_errors": 15,
+        "fixes": 1,
+        "items": 46,
+        "regressions": 4,
+        "reviewer_ties": 0,
+        "slots": 9
+      },
+      "llmbar-adver-neighbor": {
+        "base_errors": 14,
+        "captured": 9,
+        "final_errors": 27,
+        "fixes": 0,
+        "items": 134,
+        "regressions": 13,
+        "reviewer_ties": 0,
+        "slots": 26
+      }
+    },
+    "total": {
+      "base_errors": 42,
+      "captured": 23,
+      "final_errors": 71,
+      "fixes": 2,
+      "items": 319,
+      "regressions": 31,
+      "reviewer_ties": 0,
+      "slots": 62
+    }
+  }
+}

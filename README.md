@@ -29,3 +29,5 @@ A [second study](studies/transfer/README.md) tested whether critic dissent ident
 ## Contributions
 
 Sibo Tao asked whether the initial Factuality and Focus result held across additional model pairs and requested a test of why it changed. AI assistance was used to specify the comparisons, implement and run the analysis, verify the queue counts, and draft the report.
+
+[Fallible second-judge replay](studies/second-judge/README.md) follows the same confidence queue through the final decision and measures both corrections and newly introduced errors.
