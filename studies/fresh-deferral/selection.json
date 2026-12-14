@@ -1,0 +1,53 @@
+{
+  "alpha": 0,
+  "candidates": [
+    {
+      "alpha": 0,
+      "net": -74,
+      "task_net": {
+        "Factuality": 9,
+        "Focus": -83
+      }
+    },
+    {
+      "alpha": 0.25,
+      "net": -79,
+      "task_net": {
+        "Factuality": 4,
+        "Focus": -83
+      }
+    },
+    {
+      "alpha": 0.5,
+      "net": -78,
+      "task_net": {
+        "Factuality": 6,
+        "Focus": -84
+      }
+    },
+    {
+      "alpha": 1,
+      "net": -85,
+      "task_net": {
+        "Factuality": -1,
+        "Focus": -84
+      }
+    },
+    {
+      "alpha": 2,
+      "net": -92,
+      "task_net": {
+        "Factuality": -6,
+        "Focus": -86
+      }
+    },
+    {
+      "alpha": 4,
+      "net": -101,
+      "task_net": {
+        "Factuality": -13,
+        "Focus": -88
+      }
+    }
+  ]
+}
