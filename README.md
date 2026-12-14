@@ -26,6 +26,12 @@ At 10% and 30% review, Eurus continued to lose detections on Skywork/Focus (−9
 
 A [second study](studies/transfer/README.md) tested whether critic dissent identified missed errors on new tasks. On instruction following it caught 9 of 10 errors versus 7 at the same 20 review slots. On Python it caught 7 of 7 versus 6 at 32 slots, a difference consistent with shuffling dissent within confidence bands. Only the first task met the prespecified evidence criterion. On four additional held-back instruction subsets, confidence found 23 of 42 errors in 62 slots. Eurus disagreement found eight. Confidence left room for improvement on every subset, yet prioritizing dissent hurt on all four. The paired math records failed an answer-text alignment check and were excluded.
 
+## What happens when the critic makes the final decision?
+
+On 343 previously unused math and instruction-following questions, both policies delegated 68 reviews. Confidence-first finished with 164 errors. Giving disagreements priority finished with 167. The extra interventions fixed five answers and broke eight. [Frozen protocol, per-task results and offline reproduction](studies/fresh-deferral/README.md)
+
+A follow-up on those same questions matched the number of answers actually changed. Both policies changed **the same 49 answers**, fixed 14, and broke 14. The development-selected rule sorted disagreements by the same confidence score as the baseline, so matching change count made their rankings identical. The other 19 interventions explained the entire difference in final errors. This replay used archived scores and did not measure online reviewer cost. [Matched-change control and verification](studies/change-matched/README.md)
+
 ## Contributions
 
 Sibo Tao asked whether the initial Factuality and Focus result held across additional model pairs and requested a test of why it changed. AI assistance was used to specify the comparisons, implement and run the analysis, verify the queue counts, and draft the report.
