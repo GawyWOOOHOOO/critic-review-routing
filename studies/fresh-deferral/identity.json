@@ -1,0 +1,33 @@
+{
+  "distinct_rb1_prompts": 2733,
+  "distinct_rb2_dev_prompts": 968,
+  "excluded": {},
+  "kept": {
+    "Math": 183,
+    "Precise IF": 160
+  },
+  "prior_rb1_rows": 2985,
+  "rows_with_duplicate_rejected_options": 1,
+  "sources": {
+    "E": {
+      "sha256": "38ff3bdd229493711e777984008e52d19a2dac41faf5ca8f6047063475ca2776",
+      "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/openbmb/Eurus-RM-7b.json"
+    },
+    "S": {
+      "sha256": "204e9793aaa7507b5449ed7ba2bede0a4c18b315f453c6212ed2bf7f9fb777b9",
+      "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/Skywork/Skywork-Reward-Llama-3.1-8B.json"
+    },
+    "canonical": {
+      "sha256": "c8ec60efbd75d2f9dcba4121e6101f7a6015abc38a34e034ae2c7ae886265958",
+      "url": "https://huggingface.co/datasets/allenai/reward-bench-2/resolve/7ff08853b0d5686e79b13fda8677024f566a104a/data/test-00000-of-00001.parquet"
+    },
+    "rb1": {
+      "sha256": "65473c20ed0627e02503557ae102c25c6b0e66b5ed69ee327e224bb95e70ca29",
+      "url": "https://huggingface.co/datasets/allenai/reward-bench/resolve/168d848cdbbea9764fae4a544dc9ca1e6cca4931/data/filtered-00000-of-00001.parquet"
+    }
+  },
+  "verified_per_model": {
+    "Math": 183,
+    "Precise IF": 160
+  }
+}
