@@ -1,5 +1,11 @@
 # When does a critic earn its review slots?
 
+## Recent study: when supplied evidence is insufficient
+
+At four adoptions per panel, passage ranking tied closed-book confidence on one panel of constructed edits and improved on the other, with pooled utility of −1 versus −4. On human-annotated VitaminC claims it lost on one panel and tied on the other (−13 versus −10 pooled). Neither probe met its prespecified success criterion. The direct passage reader abstained on zero of the 16 insufficient-evidence cases in each probe. [Methods, limitations and aggregate counts](studies/evidence-and-abstention/README.md)
+
+## Fixed-budget critic routing
+
 A previous result suggested that an external critic helped catch factual errors and hurt review of off-topic answers. **None of eight new base–critic pairings reproduced both directions.** Holding the critic fixed gave the cleanest counterexample. On Focus, using Eurus to route reviews cost ten detections with Skywork as the base but gained 30 with Qwen. That 40-detection difference had a paired 95% item-bootstrap interval of 25 to 56.
 
 The practical question is how to spend a fixed review budget. One policy reviews the examples where the base model’s top two answers score closest together. The other moves disagreements with a second model to the front of that queue. A gain of +11 means eleven more errors reached review at the same number of slots.
