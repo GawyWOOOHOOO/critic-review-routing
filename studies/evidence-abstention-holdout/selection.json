@@ -1,0 +1,962 @@
+[
+  {
+    "pair": "266313fdcb6a9e1254d78112aecf8217a40fc90b110d68e527d77068fcd647bb",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ea2d97dc9e77c0009cdb10f_1",
+        "label": "SUPPORTS",
+        "placebo": "5ebe6f2cc9e77c00084076a9_2",
+        "passage_words": 24,
+        "placebo_words": 24
+      },
+      {
+        "record": "5ea2d97dc9e77c0009cdb10f_2",
+        "label": "REFUTES",
+        "placebo": "5ee39419c9e77c0008ccf715_2",
+        "passage_words": 24,
+        "placebo_words": 24
+      }
+    ]
+  },
+  {
+    "pair": "266e43e99ed9c9051c06e7fcb54256c69f935c5f3d0eb2b6b5141877b66275e2",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccfaf7_1",
+        "label": "SUPPORTS",
+        "placebo": "5eafed7ec9e77c0009ce0a24_1",
+        "passage_words": 40,
+        "placebo_words": 40
+      },
+      {
+        "record": "5ee39419c9e77c0008ccfaf7_2",
+        "label": "REFUTES",
+        "placebo": "5ed7ad02c9e77c00084a68b7_1",
+        "passage_words": 39,
+        "placebo_words": 39
+      }
+    ]
+  },
+  {
+    "pair": "2aa2e91b1ab93cde5478d2c67dbfc60260bcead37586020b619e76cd0797acda",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5eb29884c9e77c0008d9247e_4",
+        "label": "SUPPORTS",
+        "placebo": "5ed4de08c9e77c000848a5aa_2",
+        "passage_words": 135,
+        "placebo_words": 99
+      },
+      {
+        "record": "5eb29884c9e77c0008d9247e_3",
+        "label": "REFUTES",
+        "placebo": "5ed4de08c9e77c000848a5aa_2",
+        "passage_words": 133,
+        "placebo_words": 99
+      }
+    ]
+  },
+  {
+    "pair": "2b0221a30fdf1a8eb2d1ba88f81ff4e75d1f3444231036eea8c6d2d2affa9ee3",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccf994_1",
+        "label": "SUPPORTS",
+        "placebo": "5ed7ad02c9e77c00084a68b7_2",
+        "passage_words": 46,
+        "placebo_words": 47
+      },
+      {
+        "record": "5ee39419c9e77c0008ccf994_2",
+        "label": "REFUTES",
+        "placebo": "5ed7ad02c9e77c00084a68b7_2",
+        "passage_words": 46,
+        "placebo_words": 47
+      }
+    ]
+  },
+  {
+    "pair": "30b6f863b9578bd10138a2e69366d051492aceb9e603e8ed6bb46b502aa437b4",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ebe6f30c9e77c00084086da_4",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fec9e77c00084170a5_1",
+        "passage_words": 9,
+        "placebo_words": 9
+      },
+      {
+        "record": "5ebe6f30c9e77c00084086da_3",
+        "label": "REFUTES",
+        "placebo": "5ea2d97bc9e77c0009cda7f9_3",
+        "passage_words": 7,
+        "placebo_words": 9
+      }
+    ]
+  },
+  {
+    "pair": "32dc1cd8a091e209b7dcb9b95fa8a0068e81a3ec1905ef3ad1da48e0e847720f",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5eafed81c9e77c0009ce1aef_4",
+        "label": "SUPPORTS",
+        "placebo": "5ece9463c9e77c00084673b5_4",
+        "passage_words": 52,
+        "placebo_words": 51
+      },
+      {
+        "record": "5eafed81c9e77c0009ce1aef_3",
+        "label": "REFUTES",
+        "placebo": "5eb29889c9e77c0008d943fc_3",
+        "passage_words": 52,
+        "placebo_words": 51
+      }
+    ]
+  },
+  {
+    "pair": "32e9dc12324e89e31b68e0ec751041b5fd874a89fe381151b40b5d35a3e6c5e4",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ede072fc9e77c00084d3258_4",
+        "label": "SUPPORTS",
+        "placebo": "5ece9462c9e77c0008466ea8_1",
+        "passage_words": 37,
+        "placebo_words": 37
+      },
+      {
+        "record": "5ede072fc9e77c00084d3258_3",
+        "label": "REFUTES",
+        "placebo": "5ece9462c9e77c0008466ea8_1",
+        "passage_words": 37,
+        "placebo_words": 37
+      }
+    ]
+  },
+  {
+    "pair": "380a1f49da547eaf616f58c4dabb2667cbee314a94017fa2eea89e90fc97b8ac",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccf683_4",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fdc9e77c0008416555_2",
+        "passage_words": 27,
+        "placebo_words": 27
+      },
+      {
+        "record": "5ee39419c9e77c0008ccf683_3",
+        "label": "REFUTES",
+        "placebo": "5ec284ffc9e77c0008417a40_2",
+        "passage_words": 33,
+        "placebo_words": 33
+      }
+    ]
+  },
+  {
+    "pair": "3d45e22c3de331e40b7a2f964e852bc35fa25fbe569fa4c25357c07452975630",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5eb29888c9e77c0008d93aaa_1",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fec9e77c0008417240_3",
+        "passage_words": 12,
+        "placebo_words": 12
+      },
+      {
+        "record": "5eb29888c9e77c0008d93aaa_2",
+        "label": "REFUTES",
+        "placebo": "5ede0730c9e77c00084d355d_1",
+        "passage_words": 14,
+        "placebo_words": 14
+      }
+    ]
+  },
+  {
+    "pair": "4014301046dfbc3b22ee7ee0d242729baaa9a6200c9bb8ad4f4ae9efc9ccd605",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec284fec9e77c0008417240_4",
+        "label": "SUPPORTS",
+        "placebo": "5eb29888c9e77c0008d93aaa_1",
+        "passage_words": 12,
+        "placebo_words": 12
+      },
+      {
+        "record": "5ec284fec9e77c0008417240_3",
+        "label": "REFUTES",
+        "placebo": "5eb29888c9e77c0008d93aaa_1",
+        "passage_words": 12,
+        "placebo_words": 12
+      }
+    ]
+  },
+  {
+    "pair": "45c34609d73f376e07e4b40d040728264d736db382537a89d976119cfa59083b",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ea2d97bc9e77c0009cda796_4",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccfa15_2",
+        "passage_words": 22,
+        "placebo_words": 21
+      },
+      {
+        "record": "5ea2d97bc9e77c0009cda796_3",
+        "label": "REFUTES",
+        "placebo": "5ee39419c9e77c0008ccfa15_2",
+        "passage_words": 21,
+        "placebo_words": 21
+      }
+    ]
+  },
+  {
+    "pair": "4a0c00dd22aecca249bdcddd16f6afcca43e1716b590a83ea4ae03538918f475",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec284fec9e77c00084175a3_1",
+        "label": "SUPPORTS",
+        "placebo": "5ec284ffc9e77c0008417a40_2",
+        "passage_words": 33,
+        "placebo_words": 33
+      },
+      {
+        "record": "5ec284fec9e77c00084175a3_2",
+        "label": "REFUTES",
+        "placebo": "5ec284ffc9e77c0008417a40_2",
+        "passage_words": 33,
+        "placebo_words": 33
+      }
+    ]
+  },
+  {
+    "pair": "4a7822b139bb8fd1fdd008f05efb5ab56f18bdcb16cacda6d5167bd72cd13882",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5eafed80c9e77c0009ce166a_4",
+        "label": "SUPPORTS",
+        "placebo": "5eafed81c9e77c0009ce1aef_3",
+        "passage_words": 54,
+        "placebo_words": 52
+      },
+      {
+        "record": "5eafed80c9e77c0009ce166a_3",
+        "label": "REFUTES",
+        "placebo": "5ee39419c9e77c0008ccfbcd_1",
+        "passage_words": 48,
+        "placebo_words": 48
+      }
+    ]
+  },
+  {
+    "pair": "4e176b0eca64cb8b5d9d8aedffa8d31415ecf9fbe082b9aafdd2d7a4ad4ce2dd",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccf971_4",
+        "label": "SUPPORTS",
+        "placebo": "5eb29889c9e77c0008d94280_3",
+        "passage_words": 19,
+        "placebo_words": 19
+      },
+      {
+        "record": "5ee39419c9e77c0008ccf971_3",
+        "label": "REFUTES",
+        "placebo": "5eb29889c9e77c0008d94280_3",
+        "passage_words": 19,
+        "placebo_words": 19
+      }
+    ]
+  },
+  {
+    "pair": "4ec51434b582efd6581493e4e87d9a1a014da30b0fa18be8c9f6c3ad93601e87",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccf7a7_4",
+        "label": "SUPPORTS",
+        "placebo": "5ece9462c9e77c0008466ea8_1",
+        "passage_words": 36,
+        "placebo_words": 37
+      },
+      {
+        "record": "5ee39419c9e77c0008ccf7a7_3",
+        "label": "REFUTES",
+        "placebo": "5ece9462c9e77c0008466ea8_1",
+        "passage_words": 36,
+        "placebo_words": 37
+      }
+    ]
+  },
+  {
+    "pair": "50b1e5b6d68ab62b4e7e92d8c76b842d4ccc283ae5b2ea3ce7c89af06611aafe",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ea2d97bc9e77c0009cda7f9_4",
+        "label": "SUPPORTS",
+        "placebo": "5ebe6f2fc9e77c0008407f21_1",
+        "passage_words": 10,
+        "placebo_words": 10
+      },
+      {
+        "record": "5ea2d97bc9e77c0009cda7f9_3",
+        "label": "REFUTES",
+        "placebo": "5ec284fec9e77c00084170a5_1",
+        "passage_words": 9,
+        "placebo_words": 9
+      }
+    ]
+  },
+  {
+    "pair": "564ae311ec9610d2d7425974a2be0c7d4dc523614f184bfa6e8a8c0e95be1e45",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec5598fc9e77c000842c9f4_1",
+        "label": "SUPPORTS",
+        "placebo": "5ed7acffc9e77c00084a59e4_1",
+        "passage_words": 30,
+        "placebo_words": 30
+      },
+      {
+        "record": "5ec5598fc9e77c000842c9f4_2",
+        "label": "REFUTES",
+        "placebo": "5eafed7ec9e77c0009ce088f_2",
+        "passage_words": 29,
+        "placebo_words": 29
+      }
+    ]
+  },
+  {
+    "pair": "58e5e8b6c029c8858b10b08aa0a82cf0a7ba4754eb171c1fa17016032747ace2",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5eb29889c9e77c0008d943fc_4",
+        "label": "SUPPORTS",
+        "placebo": "5ece9463c9e77c00084673b5_4",
+        "passage_words": 51,
+        "placebo_words": 51
+      },
+      {
+        "record": "5eb29889c9e77c0008d943fc_3",
+        "label": "REFUTES",
+        "placebo": "5ece9463c9e77c00084673b5_3",
+        "passage_words": 51,
+        "placebo_words": 51
+      }
+    ]
+  },
+  {
+    "pair": "597f73f704c7913cbd3d8ec5ff4125ed390941afa131b3f4a2fe2f2525158dcc",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec284fec9e77c000841729a_4",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fcc9e77c00084160fe_3",
+        "passage_words": 25,
+        "placebo_words": 25
+      },
+      {
+        "record": "5ec284fec9e77c000841729a_3",
+        "label": "REFUTES",
+        "placebo": "5ec284fcc9e77c00084160fe_3",
+        "passage_words": 25,
+        "placebo_words": 25
+      }
+    ]
+  },
+  {
+    "pair": "5a6180279042f8af3b9dc0c3ce3827b7784b3689fb8b48c010e7b55218af7448",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ece9462c9e77c0008466ea8_1",
+        "label": "SUPPORTS",
+        "placebo": "5ede072fc9e77c00084d3258_3",
+        "passage_words": 37,
+        "placebo_words": 37
+      },
+      {
+        "record": "5ece9462c9e77c0008466ea8_2",
+        "label": "REFUTES",
+        "placebo": "5ee3949bc9e77c0008ccfdfc_1",
+        "passage_words": 34,
+        "placebo_words": 34
+      }
+    ]
+  },
+  {
+    "pair": "5cbefcf7546c104ef922b73fb25ca5db9e4f04692404dbbd6536452280d7105f",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec7d50dc9e77c0008441a4b_4",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccfbcd_2",
+        "passage_words": 76,
+        "placebo_words": 69
+      },
+      {
+        "record": "5ec7d50dc9e77c0008441a4b_3",
+        "label": "REFUTES",
+        "placebo": "5ee39419c9e77c0008ccfbcd_2",
+        "passage_words": 71,
+        "placebo_words": 69
+      }
+    ]
+  },
+  {
+    "pair": "5ccb5e5aaf9a36782f258a268439c093b65af5c6f4612f0bb28175ef825fec91",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec284ffc9e77c0008417a40_1",
+        "label": "SUPPORTS",
+        "placebo": "5ec7d50ec9e77c0008442a42_1",
+        "passage_words": 31,
+        "placebo_words": 31
+      },
+      {
+        "record": "5ec284ffc9e77c0008417a40_2",
+        "label": "REFUTES",
+        "placebo": "5ec284fec9e77c00084175a3_1",
+        "passage_words": 33,
+        "placebo_words": 33
+      }
+    ]
+  },
+  {
+    "pair": "5d3d6f7094eab1c0851017e4d082e0e6f59eacf354dc7e4660ff6cc2e5419a02",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ece9463c9e77c00084673b5_4",
+        "label": "SUPPORTS",
+        "placebo": "5eb29889c9e77c0008d943fc_3",
+        "passage_words": 51,
+        "placebo_words": 51
+      },
+      {
+        "record": "5ece9463c9e77c00084673b5_3",
+        "label": "REFUTES",
+        "placebo": "5eb29889c9e77c0008d943fc_3",
+        "passage_words": 51,
+        "placebo_words": 51
+      }
+    ]
+  },
+  {
+    "pair": "5f5cee17e56be58dea0d7dd3c9a734e9f120f349a1737c2a63f313d5c22cf130",
+    "family": "REFUTES",
+    "views": [
+      {
+        "record": "5ec284fcc9e77c00084160fe_4",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fec9e77c000841729a_3",
+        "passage_words": 25,
+        "placebo_words": 25
+      },
+      {
+        "record": "5ec284fcc9e77c00084160fe_3",
+        "label": "REFUTES",
+        "placebo": "5ec284fec9e77c000841729a_3",
+        "passage_words": 25,
+        "placebo_words": 25
+      }
+    ]
+  },
+  {
+    "pair": "325db38ab13c8ab973d416c18c251759f3a73fd8881f899b2e16ded9a3ab0051",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ede0730c9e77c00084d355d_2",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccf715_2",
+        "passage_words": 24,
+        "placebo_words": 24
+      },
+      {
+        "record": "5ede0730c9e77c00084d355d_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5eb29888c9e77c0008d93aaa_2",
+        "passage_words": 14,
+        "placebo_words": 14
+      }
+    ]
+  },
+  {
+    "pair": "34d0eae134f04a78eb0c2b664060dea99f9c400b17cbd88bdc60635d47d972d9",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ede0730c9e77c00084d35aa_2",
+        "label": "SUPPORTS",
+        "placebo": "5ece9462c9e77c0008466ea8_1",
+        "passage_words": 38,
+        "placebo_words": 37
+      },
+      {
+        "record": "5ede0730c9e77c00084d35aa_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccfa15_1",
+        "passage_words": 26,
+        "placebo_words": 26
+      }
+    ]
+  },
+  {
+    "pair": "3b791d713184cb59a2cab80f2693ccb857b86b1e1fffe77deeeb778bba95124e",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5eafed7ec9e77c0009ce0a24_2",
+        "label": "SUPPORTS",
+        "placebo": "5ebe6f2fc9e77c0008407f21_2",
+        "passage_words": 44,
+        "placebo_words": 44
+      },
+      {
+        "record": "5eafed7ec9e77c0009ce0a24_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccfaf7_1",
+        "passage_words": 40,
+        "placebo_words": 40
+      }
+    ]
+  },
+  {
+    "pair": "3c580db70499009822916b643052fcd7b0c6a70b6bdb1212af51bd4d4bfcac76",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ec284fec9e77c00084170a5_1",
+        "label": "SUPPORTS",
+        "placebo": "5ea2d97bc9e77c0009cda7f9_3",
+        "passage_words": 9,
+        "placebo_words": 9
+      },
+      {
+        "record": "5ec284fec9e77c00084170a5_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccfc69_2",
+        "passage_words": 17,
+        "placebo_words": 16
+      }
+    ]
+  },
+  {
+    "pair": "40e6133b91e83a57d88296f5e8993a6eaa849d08f1f5794c642a59e788745946",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ebe6f2fc9e77c0008407f21_1",
+        "label": "SUPPORTS",
+        "placebo": "5ea2d97bc9e77c0009cda7f9_4",
+        "passage_words": 10,
+        "placebo_words": 10
+      },
+      {
+        "record": "5ebe6f2fc9e77c0008407f21_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5eafed7ec9e77c0009ce0a24_2",
+        "passage_words": 44,
+        "placebo_words": 44
+      }
+    ]
+  },
+  {
+    "pair": "43ebc6ffbbcb66fa8b1cb98972e0efce38d394c55b2a2bde19c8dfaeb6652138",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccfa19_4",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccf715_1",
+        "passage_words": 19,
+        "placebo_words": 19
+      },
+      {
+        "record": "5ee39419c9e77c0008ccfa19_3",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284fcc9e77c0008415eb2_2",
+        "passage_words": 20,
+        "placebo_words": 20
+      }
+    ]
+  },
+  {
+    "pair": "471b739f0dc7b5d7b5d5b586a0b6f3ec104cb6e9386657c1442524626556976e",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccfc69_1",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccfa19_4",
+        "passage_words": 18,
+        "placebo_words": 19
+      },
+      {
+        "record": "5ee39419c9e77c0008ccfc69_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284fec9e77c00084170a5_2",
+        "passage_words": 16,
+        "placebo_words": 17
+      }
+    ]
+  },
+  {
+    "pair": "50b88cda52f8094c29a243d73cddfc582df9c8d1ad1acae6a7ecfa045b5226b9",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ec284fdc9e77c0008416555_1",
+        "label": "SUPPORTS",
+        "placebo": "5eb29884c9e77c0008d92477_2",
+        "passage_words": 28,
+        "placebo_words": 28
+      },
+      {
+        "record": "5ec284fdc9e77c0008416555_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5eb95738c9e77c0008fa14cc_1",
+        "passage_words": 27,
+        "placebo_words": 27
+      }
+    ]
+  },
+  {
+    "pair": "530da778f25eee5a7ecf324cc16893256eb663147da52d72c9a31d75456fecea",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ed7ad02c9e77c00084a68b7_1",
+        "label": "SUPPORTS",
+        "placebo": "5ee39419c9e77c0008ccfaf7_2",
+        "passage_words": 39,
+        "placebo_words": 39
+      },
+      {
+        "record": "5ed7ad02c9e77c00084a68b7_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccf994_2",
+        "passage_words": 47,
+        "placebo_words": 46
+      }
+    ]
+  },
+  {
+    "pair": "5720f1535bf383a2ebf6baecda7870f53bf816c95ed4626fa11d28a09c9a5739",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5eb29884c9e77c0008d92477_1",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fdc9e77c0008416555_2",
+        "passage_words": 27,
+        "placebo_words": 27
+      },
+      {
+        "record": "5eb29884c9e77c0008d92477_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284fdc9e77c0008416555_1",
+        "passage_words": 28,
+        "placebo_words": 28
+      }
+    ]
+  },
+  {
+    "pair": "5796a63cc9b49ecf3f331d570039198b1d2463e0eef5f5ecdc8d9a83bb5a5053",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5eafed7ec9e77c0009ce088f_2",
+        "label": "SUPPORTS",
+        "placebo": "5ec5598fc9e77c000842c9f4_2",
+        "passage_words": 29,
+        "placebo_words": 29
+      },
+      {
+        "record": "5eafed7ec9e77c0009ce088f_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ede0730c9e77c00084d35aa_1",
+        "passage_words": 26,
+        "placebo_words": 26
+      }
+    ]
+  },
+  {
+    "pair": "5848a2da212625bb59006cad0ded23bed8d7533659b0fcd7d800f2c2dc06b524",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ebe6f2cc9e77c00084076a9_2",
+        "label": "SUPPORTS",
+        "placebo": "5ea2d97dc9e77c0009cdb10f_1",
+        "passage_words": 24,
+        "placebo_words": 24
+      },
+      {
+        "record": "5ebe6f2cc9e77c00084076a9_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccf715_1",
+        "passage_words": 19,
+        "placebo_words": 19
+      }
+    ]
+  },
+  {
+    "pair": "585c48e9f97fbed11c2b2b9737419ec2ea939be7a3303f060e088ff2b5c90bf3",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee3949bc9e77c0008ccfdfc_2",
+        "label": "SUPPORTS",
+        "placebo": "5ed4de08c9e77c000848a5aa_1",
+        "passage_words": 88,
+        "placebo_words": 94
+      },
+      {
+        "record": "5ee3949bc9e77c0008ccfdfc_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ece9462c9e77c0008466ea8_2",
+        "passage_words": 34,
+        "placebo_words": 34
+      }
+    ]
+  },
+  {
+    "pair": "59f1d26a6821290ce50f0141b349ba2e17bf73fefa504415a86e39c0e4c129bb",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccf715_1",
+        "label": "SUPPORTS",
+        "placebo": "5eb29889c9e77c0008d94280_3",
+        "passage_words": 19,
+        "placebo_words": 19
+      },
+      {
+        "record": "5ee39419c9e77c0008ccf715_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ede0730c9e77c00084d355d_2",
+        "passage_words": 24,
+        "placebo_words": 24
+      }
+    ]
+  },
+  {
+    "pair": "5ffcb3162870471d543cc33c1dc0a5cf8129b284166745558bb0951a59129d86",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ed4de08c9e77c000848a5aa_2",
+        "label": "SUPPORTS",
+        "placebo": "5ee3949bc9e77c0008ccfdfc_2",
+        "passage_words": 99,
+        "placebo_words": 88
+      },
+      {
+        "record": "5ed4de08c9e77c000848a5aa_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee3949bc9e77c0008ccfdfc_2",
+        "passage_words": 94,
+        "placebo_words": 88
+      }
+    ]
+  },
+  {
+    "pair": "6185a81d49955a037605ed997f542c8ce2d28faddcf6d7f4c77380412a2bb09e",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccfbcd_2",
+        "label": "SUPPORTS",
+        "placebo": "5ec7d50dc9e77c0008441a4b_3",
+        "passage_words": 69,
+        "placebo_words": 71
+      },
+      {
+        "record": "5ee39419c9e77c0008ccfbcd_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5eafed80c9e77c0009ce166a_3",
+        "passage_words": 48,
+        "placebo_words": 48
+      }
+    ]
+  },
+  {
+    "pair": "6778da70f1abaf87f1811b41a17494820d8ed3b25cf9f27d8c9b673112e9f6ab",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ec284fcc9e77c0008415eb2_3",
+        "label": "SUPPORTS",
+        "placebo": "5ed4de07c9e77c0008489fbb_2",
+        "passage_words": 62,
+        "placebo_words": 61
+      },
+      {
+        "record": "5ec284fcc9e77c0008415eb2_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccfa19_3",
+        "passage_words": 20,
+        "placebo_words": 20
+      }
+    ]
+  },
+  {
+    "pair": "6c154bd980a23306214b195bba87d5e82b5835ba01ba35d35215ed9dc46b5711",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ec284fec9e77c0008416da1_1",
+        "label": "SUPPORTS",
+        "placebo": "5ebe6f2cc9e77c00084076a9_2",
+        "passage_words": 23,
+        "placebo_words": 24
+      },
+      {
+        "record": "5ec284fec9e77c0008416da1_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ee39419c9e77c0008ccfa19_4",
+        "passage_words": 19,
+        "placebo_words": 19
+      }
+    ]
+  },
+  {
+    "pair": "71a7d27bf8a22250a5b27c9f36906450e34c4ec6f4bd23df22794a5021084580",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ec7d50ec9e77c0008442a42_2",
+        "label": "SUPPORTS",
+        "placebo": "5ec284ffc9e77c0008417a40_1",
+        "passage_words": 31,
+        "placebo_words": 31
+      },
+      {
+        "record": "5ec7d50ec9e77c0008442a42_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284ffc9e77c0008417a40_1",
+        "passage_words": 31,
+        "placebo_words": 31
+      }
+    ]
+  },
+  {
+    "pair": "7643a8309b6722c879b8f7a03417d56e2e1971d2142145122685746ab2a4de0d",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ed7acffc9e77c00084a59e4_2",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fdc9e77c0008416555_1",
+        "passage_words": 28,
+        "placebo_words": 28
+      },
+      {
+        "record": "5ed7acffc9e77c00084a59e4_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec5598fc9e77c000842c9f4_1",
+        "passage_words": 30,
+        "placebo_words": 30
+      }
+    ]
+  },
+  {
+    "pair": "773b8d1cd9bf7d558033d5c02d596a2c426162cf9b6b243bf4d49b73b1be0c19",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5eb95738c9e77c0008fa14cc_1",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fdc9e77c0008416555_2",
+        "passage_words": 27,
+        "placebo_words": 27
+      },
+      {
+        "record": "5eb95738c9e77c0008fa14cc_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ebe6f2cc9e77c00084076a9_1",
+        "passage_words": 19,
+        "placebo_words": 19
+      }
+    ]
+  },
+  {
+    "pair": "7ca1d1a27289c7012b7e1b3c2968736c0b4524dbbf7130f2035c273f4f058f5c",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ed4de07c9e77c0008489fbb_2",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fcc9e77c0008415eb2_3",
+        "passage_words": 61,
+        "placebo_words": 62
+      },
+      {
+        "record": "5ed4de07c9e77c0008489fbb_1",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284fcc9e77c0008415eb2_3",
+        "passage_words": 59,
+        "placebo_words": 62
+      }
+    ]
+  },
+  {
+    "pair": "818a581ed42ea7dc36ffcb5dc668b78a85dfa5e3d02ffad1452a29de829710f6",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5ee39419c9e77c0008ccfa15_1",
+        "label": "SUPPORTS",
+        "placebo": "5eafed7ec9e77c0009ce088f_1",
+        "passage_words": 26,
+        "placebo_words": 26
+      },
+      {
+        "record": "5ee39419c9e77c0008ccfa15_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ea2d97bc9e77c0009cda796_3",
+        "passage_words": 21,
+        "placebo_words": 21
+      }
+    ]
+  },
+  {
+    "pair": "856a5e2fa0c96c9225ad7679d73c356a85d4eb661cb03d2a51e891b3e71b0c5f",
+    "family": "NOT ENOUGH INFO",
+    "views": [
+      {
+        "record": "5eb29889c9e77c0008d94280_3",
+        "label": "SUPPORTS",
+        "placebo": "5ec284fec9e77c0008416da1_2",
+        "passage_words": 19,
+        "placebo_words": 19
+      },
+      {
+        "record": "5eb29889c9e77c0008d94280_2",
+        "label": "NOT ENOUGH INFO",
+        "placebo": "5ec284fec9e77c0008417240_4",
+        "passage_words": 12,
+        "placebo_words": 12
+      }
+    ]
+  }
+]
