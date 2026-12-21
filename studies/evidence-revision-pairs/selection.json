@@ -1,0 +1,434 @@
+[
+  {
+    "pair": "000420e9fae3fb02e21c0a4277e54e01950f18130d71fa2a91dee1fb7ac057a5",
+    "family": "REFUTES",
+    "revision_id": "500439512",
+    "records": [
+      "5ea2d97dc9e77c0009cda959_4",
+      "5ea2d97dc9e77c0009cda959_3"
+    ]
+  },
+  {
+    "pair": "01b0f450fb582e74caa698ac2dcc566c5682fe21af929be299775342fcdab4ee",
+    "family": "REFUTES",
+    "revision_id": "783240191",
+    "records": [
+      "5ee39419c9e77c0008ccf95c_1",
+      "5ee39419c9e77c0008ccf95c_2"
+    ]
+  },
+  {
+    "pair": "032dac88439fc03ef76aeb4166f541a096cf7b9ed515acfad716d62f145233e1",
+    "family": "REFUTES",
+    "revision_id": "614235128",
+    "records": [
+      "5ec284fdc9e77c000841657c_4",
+      "5ec284fdc9e77c000841657c_3"
+    ]
+  },
+  {
+    "pair": "053dd86d04315d3871bbce738d1d001acabaa1c719652a17750392ab41c03d48",
+    "family": "REFUTES",
+    "revision_id": "883045150",
+    "records": [
+      "5ebe6f2ec9e77c00084079a4_1",
+      "5ebe6f2ec9e77c00084079a4_2"
+    ]
+  },
+  {
+    "pair": "0688725c3f39d86244df51a705728f61d75fd7574151ee102cd41cca524a21be",
+    "family": "REFUTES",
+    "revision_id": "675889874",
+    "records": [
+      "5ee39419c9e77c0008ccf757_1",
+      "5ee39419c9e77c0008ccf757_2"
+    ]
+  },
+  {
+    "pair": "0905d6fc4da1bb61c46667c5547a59a91f8d5be6961f11b739eb22fea3123449",
+    "family": "REFUTES",
+    "revision_id": "848462454",
+    "records": [
+      "5ee3949bc9e77c0008cd01aa_4",
+      "5ee3949bc9e77c0008cd01aa_3"
+    ]
+  },
+  {
+    "pair": "09a514c8d6c400173d7e0ca2e08862c06c91f389baa3cd0300fc57d0ea151f32",
+    "family": "REFUTES",
+    "revision_id": "893133730",
+    "records": [
+      "5ebe6f2dc9e77c000840777f_4",
+      "5ebe6f2dc9e77c000840777f_3"
+    ]
+  },
+  {
+    "pair": "0aa896f49f4ca8fe83bb7bc2c94b4a77236be942385c423242625d7abeb24ca8",
+    "family": "REFUTES",
+    "revision_id": "710425802",
+    "records": [
+      "5eafed80c9e77c0009ce112d_4",
+      "5eafed80c9e77c0009ce112d_3"
+    ]
+  },
+  {
+    "pair": "0bd16e3020837e3c41556d7998b5e3c6a79e2d258278826897b85f045d620505",
+    "family": "REFUTES",
+    "revision_id": "829560224",
+    "records": [
+      "5ee39419c9e77c0008ccfad4_1",
+      "5ee39419c9e77c0008ccfad4_2"
+    ]
+  },
+  {
+    "pair": "0ffc37a2e18d04ca5ebcde8a7260a28a471eb196470da4b7d58f69cd89a7600c",
+    "family": "REFUTES",
+    "revision_id": "488566833",
+    "records": [
+      "5ec284fdc9e77c00084164a9_1",
+      "5ec284fdc9e77c00084164a9_2"
+    ]
+  },
+  {
+    "pair": "1081a0d0b0b2649036ce2a3766d00ae0494db7a4657f0816395531105acf6297",
+    "family": "REFUTES",
+    "revision_id": "446714552",
+    "records": [
+      "5ea2d97bc9e77c0009cda6c8_1",
+      "5ea2d97bc9e77c0009cda6c8_2"
+    ]
+  },
+  {
+    "pair": "109a091d1ba65886d62bf7a940a6e9d7c542e1c1b2854fb1bc3a7ff93dbbffa1",
+    "family": "REFUTES",
+    "revision_id": "629477417",
+    "records": [
+      "5ee39417c9e77c0008cce69e_4",
+      "5ee39417c9e77c0008cce69e_3"
+    ]
+  },
+  {
+    "pair": "15bf89ba67592804fe74a447cb7eb01e87efa0836ad4df628715f07735774f5c",
+    "family": "REFUTES",
+    "revision_id": "751506413",
+    "records": [
+      "5eafed81c9e77c0009ce1867_4",
+      "5eafed81c9e77c0009ce1867_3"
+    ]
+  },
+  {
+    "pair": "1703569f8ce99111b57a10265590da07d937ba18333b65cede56cb877d785675",
+    "family": "REFUTES",
+    "revision_id": "558787636",
+    "records": [
+      "5ec55988c9e77c000842b97d_4",
+      "5ec55988c9e77c000842b97d_3"
+    ]
+  },
+  {
+    "pair": "17a99dddc34a7a103bb80bf83bf489a016dce30c272b25ad906bfb259740fd5e",
+    "family": "REFUTES",
+    "revision_id": "932026107",
+    "records": [
+      "5ebe6f32c9e77c0008409717_1",
+      "5ebe6f32c9e77c0008409717_2"
+    ]
+  },
+  {
+    "pair": "17f1a357cd29f0d8d7ca5038b0773064d5e632067c10e84be5faf7e147936686",
+    "family": "REFUTES",
+    "revision_id": "703121812",
+    "records": [
+      "5ee39419c9e77c0008ccfba1_4",
+      "5ee39419c9e77c0008ccfba1_3"
+    ]
+  },
+  {
+    "pair": "180e7e965424bc35c6e726245330201322d69a2e4afdd21b948920786cc6d01b",
+    "family": "REFUTES",
+    "revision_id": "926111792",
+    "records": [
+      "5eb9573bc9e77c0008fa1a4c_4",
+      "5eb9573bc9e77c0008fa1a4c_3"
+    ]
+  },
+  {
+    "pair": "191eae9e0940ef91905f52384eb055a4660bd5f816ae21e43591f1f25bf51c65",
+    "family": "REFUTES",
+    "revision_id": "919943074",
+    "records": [
+      "5ec284fec9e77c000841700e_1",
+      "5ec284fec9e77c000841700e_2"
+    ]
+  },
+  {
+    "pair": "197cda05ca7913e3353317486d9efb21c9b4c0daadb1c43df057c88ef9134715",
+    "family": "REFUTES",
+    "revision_id": "692943288",
+    "records": [
+      "5ee39419c9e77c0008ccf83b_1",
+      "5ee39419c9e77c0008ccf83b_2"
+    ]
+  },
+  {
+    "pair": "2113b4af9e930cf339109bcc64359162215bd585c27672a3db685cf5949af84a",
+    "family": "REFUTES",
+    "revision_id": "845251120",
+    "records": [
+      "5ed7ad02c9e77c00084a6dad_4",
+      "5ed7ad02c9e77c00084a6dad_3"
+    ]
+  },
+  {
+    "pair": "2161b56f5890ed7f2ccc575041137df8feb3831321b9275ce1249f3e4e80f82a",
+    "family": "REFUTES",
+    "revision_id": "291402123",
+    "records": [
+      "5ee39419c9e77c0008ccfc1c_1",
+      "5ee39419c9e77c0008ccfc1c_2"
+    ]
+  },
+  {
+    "pair": "22065e7a57c586197b89d73c58aa3fbbfd3aa2432fe9c839c42b35dc0437701f",
+    "family": "REFUTES",
+    "revision_id": "772945848",
+    "records": [
+      "5eb29883c9e77c0008d9230f_1",
+      "5eb29883c9e77c0008d9230f_2"
+    ]
+  },
+  {
+    "pair": "247372240ce2b0bca0c2cda94706cf99631d5e67fe7734054d1b26132e484af5",
+    "family": "REFUTES",
+    "revision_id": "812775835",
+    "records": [
+      "5eb29887c9e77c0008d92c6e_4",
+      "5eb29887c9e77c0008d92c6e_3"
+    ]
+  },
+  {
+    "pair": "25d3b38486ba1d7b8dd632f3e6fb1942d7708a05181eec16b1bdba4ea225eb5e",
+    "family": "REFUTES",
+    "revision_id": "618481836",
+    "records": [
+      "5ee39419c9e77c0008ccf915_4",
+      "5ee39419c9e77c0008ccf915_3"
+    ]
+  },
+  {
+    "pair": "000fe191c94b3dc4cca35044c596beb5e09d124da4b61d67d126ea7e03b1867b",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "526082849",
+    "records": [
+      "5ee39419c9e77c0008ccf9ba_4",
+      "5ee39419c9e77c0008ccf9ba_3"
+    ]
+  },
+  {
+    "pair": "016203f77983204b2ba9d17fb1d3a76d4982d5b2572e75f2f900d3205a997fc6",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "888577507",
+    "records": [
+      "5ece9464c9e77c0008467eea_4",
+      "5ece9464c9e77c0008467eea_3"
+    ]
+  },
+  {
+    "pair": "01685e8524c68263379e0abe7e82cee13762b2f6f3a1c3109eeb78a0af1f9afa",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "809895870",
+    "records": [
+      "5ece9464c9e77c0008467e42_2",
+      "5ece9464c9e77c0008467e42_1"
+    ]
+  },
+  {
+    "pair": "01e917f4fa40fe3481088e40dc0cd62b1f9b4d2ba4914440a90c02a6f059fc09",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "762927911",
+    "records": [
+      "5ee3949bc9e77c0008ccfe32_2",
+      "5ee3949bc9e77c0008ccfe32_1"
+    ]
+  },
+  {
+    "pair": "02886c01537edc47c098ee87925f0e8813e32b8ce20559d011940cc1ed5f68d3",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "668889954",
+    "records": [
+      "5eafed7ec9e77c0009ce09fd_1",
+      "5eafed7ec9e77c0009ce09fd_2"
+    ]
+  },
+  {
+    "pair": "0304143343db15fa65ba6c042319a9ce50075278acfc27229450c2bc80488d7c",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "877478042",
+    "records": [
+      "5ee3949ac9e77c0008ccfd59_1",
+      "5ee3949ac9e77c0008ccfd59_2"
+    ]
+  },
+  {
+    "pair": "03a9ee301353a7d3d527feae1f45364b78525079d22f902f507818a15825958a",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "193742419",
+    "records": [
+      "5ec5598ec9e77c000842c8ac_2",
+      "5ec5598ec9e77c000842c8ac_1"
+    ]
+  },
+  {
+    "pair": "0874ce6b9556c9cb42288118e9e5825cd684d0b08e2d2cd5b8f20021f309f47d",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "474388146",
+    "records": [
+      "5ea2d97bc9e77c0009cda7d4_1",
+      "5ea2d97bc9e77c0009cda7d4_2"
+    ]
+  },
+  {
+    "pair": "092ced24a0aa7e9deeea52f21eae3c2415bb4716cb376fc561643fcffdf52ec2",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "686733565",
+    "records": [
+      "5ec284fdc9e77c0008416864_4",
+      "5ec284fdc9e77c0008416864_3"
+    ]
+  },
+  {
+    "pair": "12c9a3edd0ed14e2bba5083bbdd60dd50dc1500db44c4d4e426b537749604f4b",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "716500872",
+    "records": [
+      "5ee39419c9e77c0008ccf9bb_2",
+      "5ee39419c9e77c0008ccf9bb_1"
+    ]
+  },
+  {
+    "pair": "14bbb5a892d295a2a81dcfdd6de0f55a0078e25df3ded4d777380e1c38be208b",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "824131045",
+    "records": [
+      "5ee39419c9e77c0008ccfaa1_2",
+      "5ee39419c9e77c0008ccfaa1_1"
+    ]
+  },
+  {
+    "pair": "14d769d882ff0b58b4bf6d47ed5f45fed337be997ec8944c3e790b9d04bd51a8",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "931981925",
+    "records": [
+      "5ec284fec9e77c00084173d3_1",
+      "5ec284fec9e77c00084173d3_2"
+    ]
+  },
+  {
+    "pair": "15b28e1ae3a53c147e34b52bdebdbb0e02a0dcd43a336535c579d08354216e13",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "818831215",
+    "records": [
+      "5ed7acfdc9e77c00084a568d_2",
+      "5ed7acfdc9e77c00084a568d_1"
+    ]
+  },
+  {
+    "pair": "18726919e526fdacad9a1cab105d3964d6c79237532903a3b2e3fea5307595b8",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "594671017",
+    "records": [
+      "5ee3949bc9e77c0008ccffbf_1",
+      "5ee3949bc9e77c0008ccffbf_2"
+    ]
+  },
+  {
+    "pair": "191ad865e8f91745dae6cfe3d1f469e413a8aa11928660ade46517330eb6fc34",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "893339893",
+    "records": [
+      "5ee39416c9e77c0008ccda9d_2",
+      "5ee39416c9e77c0008ccda9d_1"
+    ]
+  },
+  {
+    "pair": "1ca489f2b3c101e1a32e76808ce1d09ed649d7510a793bd46d4ac46da616a7a7",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "875141114",
+    "records": [
+      "5ec284ffc9e77c0008417927_1",
+      "5ec284ffc9e77c0008417927_2"
+    ]
+  },
+  {
+    "pair": "21c1c95b2d7bfc5988203ac03bde738d7a4886807d66ea1e332d4dff0482896a",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "504307804",
+    "records": [
+      "5ec284fdc9e77c0008416262_1",
+      "5ec284fdc9e77c0008416262_2"
+    ]
+  },
+  {
+    "pair": "22fa222b00ce4a1488085db477ba895a352dbde96fd3854543718864fac5ff9d",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "801812850",
+    "records": [
+      "5ee39419c9e77c0008ccf806_1",
+      "5ee39419c9e77c0008ccf806_2"
+    ]
+  },
+  {
+    "pair": "28e6d3a421c7937869497cc6ebed4886c93ae157dbbb627c2dc2d760ad736fa3",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "909525113",
+    "records": [
+      "5ece9460c9e77c0008465ad2_2",
+      "5ece9460c9e77c0008465ad2_1"
+    ]
+  },
+  {
+    "pair": "2a2a39bc772b0beaadf61d4d3940eb2e08a85ba92e3efc4ad8b7b502400122fd",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "635470445",
+    "records": [
+      "5ee3949bc9e77c0008cd019e_1",
+      "5ee3949bc9e77c0008cd019e_2"
+    ]
+  },
+  {
+    "pair": "2c3338840f199281f5ddfb0104a2dd40d44cf78d7dc9bb0ef9fdff9b03c643be",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "821556084",
+    "records": [
+      "5ec284fdc9e77c0008416310_2",
+      "5ec284fdc9e77c0008416310_1"
+    ]
+  },
+  {
+    "pair": "2c9ab5865d20e2d7a499aec393e20685606a9dba7ed549527b8ed0caaf23c98a",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "788935039",
+    "records": [
+      "5ee3949bc9e77c0008cd00ea_2",
+      "5ee3949bc9e77c0008cd00ea_1"
+    ]
+  },
+  {
+    "pair": "2cb6499783ac0d8e20b71a151e1b505e3d9f306b84e188409f968fd676d0ad3c",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "892001865",
+    "records": [
+      "5ec284fcc9e77c0008415e27_3",
+      "5ec284fcc9e77c0008415e27_2"
+    ]
+  },
+  {
+    "pair": "31b6fb227e1f026f5346cdca1ec8e9c53c2903f44dacb679e39a570783daf745",
+    "family": "NOT ENOUGH INFO",
+    "revision_id": "593371320",
+    "records": [
+      "5ec284fdc9e77c00084168aa_1",
+      "5ec284fdc9e77c00084168aa_2"
+    ]
+  }
+]
