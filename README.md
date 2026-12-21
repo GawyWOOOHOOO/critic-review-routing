@@ -4,6 +4,8 @@
 
 On 48 matched Wikipedia revision pairs, the critic ranked supporting evidence higher in 41. It got both labels right in five pairs and never correctly identified any of the 24 insufficient-evidence versions. At the same number of accepted claims, it beat closed-book confidence in both groups, but lost to keeping all claims unaccepted on refutations and to lexical overlap on insufficient evidence. [Frozen protocol, results, and reproduction](studies/evidence-revision-pairs/README.md)
 
+On 48 further article-disjoint pairs, a different-article placebo veto selected 22 proposed corrections, fixed 12 errors and introduced eight. It failed to beat keeping the base and both matched-confidence controls under the frozen harm-weighted criterion. Whether it helped relative to confidence depended on the kind of evidence. [Fresh abstention evaluation](studies/evidence-abstention-holdout/README.md)
+
 ## When supplied evidence is insufficient
 
 At four adoptions per panel, passage ranking tied closed-book confidence on one panel of constructed edits and improved on the other, with pooled utility of −1 versus −4. On human-annotated VitaminC claims it lost on one panel and tied on the other (−13 versus −10 pooled). Neither probe met its prespecified success criterion. The direct passage reader abstained on zero of the 16 insufficient-evidence cases in each probe. [Methods, limitations and aggregate counts](studies/evidence-and-abstention/README.md)
