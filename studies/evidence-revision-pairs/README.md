@@ -37,7 +37,7 @@ python3 revision_pairs.py manifest "$source" | cmp - selection.json
 python3 revision_pairs.py results "$source" logits.json | cmp - results.json
 ```
 
-To repeat model inference, use the snapshot and revision named in [the protocol](protocol.md). The script checks the model weights and tokenizer against the locked file hashes before it loads them. Save the rerun in a new path.
+To repeat inference, download the pinned [MLX Qwen2.5-Coder-1.5B-Instruct 4-bit snapshot](https://huggingface.co/mlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit/tree/b3252a2f97102b1fb1571fec2c9b27219a8536be) and set `snapshot` to its local directory. The script checks the model and tokenizer file hashes before loading them. The offline command assumes Python 3.12 and the packages in `inference-requirements.txt` are already available in the `uv` cache. To populate that cache, run `uv run --no-project --python 3.12 --with-requirements inference-requirements.txt python -c 'import mlx.core, mlx_lm'` once with network access. Save each rerun to a new output path.
 
 Two runs on Apple M5 with macOS 26.1, MLX 0.31.0 and MLX-LM 0.31.1 produced byte-identical logits. The source manifest and derived results also reproduced byte-for-byte. A separate reviewer reconstructed the aggregates from the source rows and saved logits.
 
