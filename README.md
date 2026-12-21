@@ -1,6 +1,10 @@
 # When does a critic earn its review slots?
 
-## Recent study: when supplied evidence is insufficient
+## Same claim, different evidence
+
+On 48 matched Wikipedia revision pairs, the critic ranked supporting evidence higher in 41. It got both labels right in five pairs and never correctly identified any of the 24 insufficient-evidence versions. At the same number of accepted claims, it beat closed-book confidence in both groups, but lost to keeping all claims unaccepted on refutations and to lexical overlap on insufficient evidence. [Frozen protocol, results, and reproduction](studies/evidence-revision-pairs/README.md)
+
+## When supplied evidence is insufficient
 
 At four adoptions per panel, passage ranking tied closed-book confidence on one panel of constructed edits and improved on the other, with pooled utility of −1 versus −4. On human-annotated VitaminC claims it lost on one panel and tied on the other (−13 versus −10 pooled). Neither probe met its prespecified success criterion. The direct passage reader abstained on zero of the 16 insufficient-evidence cases in each probe. [Methods, limitations and aggregate counts](studies/evidence-and-abstention/README.md)
 
